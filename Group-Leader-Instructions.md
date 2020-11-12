@@ -10,12 +10,12 @@ A fork is a copy of a repository. Forking allows you to have a copy associated w
 
 After the repository is done being copied, you'll see that the repository is now listed as one of your own, with an indication that it originally belongs to `alcantarar`:
 
-![](https://raw.githubusercontent.com/alcantarar/UWM_GitHub_Workshop/master/media/successful_fork.png)
+![](https://raw.githubusercontent.com/alcantarar/UWM_GitHub_Workshop/main/media/successful_fork.png)
 
 ### 2. Invite collaborators
 Next, add your group members to the project. As the leader, across the top you'll have an extra button called "Settings". Click this, then Manage Access, then add collaborators. You can then add your group members by Github username.
 Additional help can be found [here](https://docs.github.com/en/github/setting-up-and-managing-your-github-user-account/inviting-collaborators-to-a-personal-repository).
 
-![](https://raw.githubusercontent.com/alcantarar/UWM_GitHub_Workshop/master/media/add_collab.png)
+![](https://raw.githubusercontent.com/alcantarar/UWM_GitHub_Workshop/main/media/add_collab.png)
 
 Now everyone should be able to see and edit the repository!
