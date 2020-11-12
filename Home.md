@@ -1,1 +1,3 @@
-Welcome to the UWM_GitHub_Workshop wiki!
+Welcome to the UWM GitHub Workshop wiki!
+
+If you weren't able to make it to the workshop, you can watch a recording of a previous version for the workshop [here](https://youtu.be/6OkOmPqumWo) and then follow along by working through the `breakout_1.md` and `breakout_2.md` files in the `Tutorial_Instructions` folder of the [original repository](https://github.com/alcantarar/ASB_Tutorial). There are example scripts in MATLAB/Python/R that accompany the tutorial. 
